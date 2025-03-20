@@ -1,4 +1,3 @@
-
 ## Tips and Tricks
 
 
@@ -68,7 +67,7 @@ After performing any of the above operations, you can press `Alt`+`u` to undo th
 ### Sudo mode
 When sff is run as a regular user, pressing `Ctrl`+`t` switches to sudo mode. In this mode, the following operations are be executed with superuser (root) privileges:
 
-- All extension functions
+- All extension functions (including copy, move, delete, etc.)
 - File editing
 
 All other operations are still performed by the current user. Press `Ctrl`+`t` again to exit sudo mode.
