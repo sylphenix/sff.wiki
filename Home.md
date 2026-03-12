@@ -118,6 +118,16 @@ sff on macOS depends on `ncurses` from Homebrew. Before compiling and installing
 brew install ncurses
 ```
 
+Build and install
+- For Apple Silicon Macs:
+```
+sudo make install INCS='-I/opt/homebrew/opt/ncurses/include' LIBS='-L/opt/homebrew/opt/ncurses/lib -lncursesw'
+```
+- For Intel Macs:
+```
+sudo make install INCS='-I/usr/local/opt/ncurses/include' LIBS='-L/usr/local/opt/ncurses/lib -lncursesw'
+```
+
 For Alt+key to work properly, you need to configure your terminal emulator:
 - Terminal.app: Go to Terminal > Preferences. In the `Profiles` section, check `Use Option as Meta key`.
 
